@@ -1,0 +1,17 @@
+name = "vk-tg-food-watcher"
+main = "src/index.js"
+compatibility_date = "2025-11-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[vars]
+VK_CREATOR_IDS = "-235983344,-236018807"
+GITHUB_OWNER = "raushanbbu60"
+GITHUB_REPO = "vk-food-creators-telegram-hd-bot"
+GITHUB_WORKFLOW = "vk_telegram_hd.yml"
+GITHUB_REF = "main"
+
+[[kv_namespaces]]
+binding = "VK_TG_FOOD_STATE"
+id = "c9913e4d14c844e597129062b11e612e"
